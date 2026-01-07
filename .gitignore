@@ -1,4 +1,4 @@
-.nimcache/
+.nimcache*
 cdiff
 deps
 nim.cfg
